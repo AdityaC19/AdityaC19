@@ -1,10 +1,10 @@
-# Aditya Chichghare
+# <img src="assets/portfolio/monogram.svg" width="44" height="44" align="absmiddle" alt=""> Aditya Chichghare
 
 **Data Engineer** &nbsp; · &nbsp; Lakehouses &nbsp; / &nbsp; Streaming &nbsp; / &nbsp; Analytics
 
 I build data pipelines, dashboards, and business apps. My projects range from processing healthcare claims in **Delta Lake** to streaming live crypto prices with **Microsoft Fabric**.
 
-![Azure](assets/portfolio/azure.svg) ![Databricks](assets/portfolio/databricks.svg) ![Snowflake](assets/portfolio/snowflake.svg) ![dbt](assets/portfolio/dbt.svg) ![Fabric](assets/portfolio/fabric.svg) ![Python](assets/portfolio/python.svg) ![SQL](assets/portfolio/sql.svg) ![Power BI](assets/portfolio/powerbi.svg)
+![Azure](assets/portfolio/azure.svg) ![Databricks](assets/portfolio/databricks.svg) ![Snowflake](assets/portfolio/snowflake.svg) ![dbt](assets/portfolio/dbt.svg) ![Fabric](assets/portfolio/fabric.svg) ![Python](assets/portfolio/python.svg) ![SQL](assets/portfolio/sql.svg) ![Power BI](assets/portfolio/powerbi.svg) ![Power Platform](assets/portfolio/powerplatform.svg)
 
 ## Featured projects
 
@@ -21,7 +21,7 @@ I build data pipelines, dashboards, and business apps. My projects range from pr
 **20 projects** across **7 technology areas**. Expand a section to see the repositories and tools.
 
 <details>
-<summary>🧱 <strong>Databricks — Lakehouse Engineering</strong> &nbsp; <code>8 projects</code></summary>
+<summary><img src="assets/portfolio/databricks-icon.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;<strong>Databricks — Lakehouse Engineering</strong> &nbsp; <code>8 projects</code></summary>
 
 | Project | What it does | Tools |
 |---|---|---|
@@ -37,7 +37,7 @@ I build data pipelines, dashboards, and business apps. My projects range from pr
 </details>
 
 <details>
-<summary>☁️ <strong>Azure — Data Engineering</strong> &nbsp; <code>2 projects</code></summary>
+<summary><img src="assets/portfolio/azure-icon.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;<strong>Azure — Data Engineering</strong> &nbsp; <code>2 projects</code></summary>
 
 | Project | What it does | Tools |
 |---|---|---|
@@ -47,7 +47,7 @@ I build data pipelines, dashboards, and business apps. My projects range from pr
 </details>
 
 <details>
-<summary>⚡ <strong>Microsoft Fabric — Real-Time Intelligence</strong> &nbsp; <code>1 project</code></summary>
+<summary><img src="assets/portfolio/fabric-icon.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;<strong>Microsoft Fabric — Real-Time Intelligence</strong> &nbsp; <code>1 project</code></summary>
 
 | Project | What it does | Tools |
 |---|---|---|
@@ -56,7 +56,7 @@ I build data pipelines, dashboards, and business apps. My projects range from pr
 </details>
 
 <details>
-<summary>❄️ <strong>Snowflake — Data Engineering</strong> &nbsp; <code>2 projects</code></summary>
+<summary><img src="assets/portfolio/snowflake-icon.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;<strong>Snowflake — Data Engineering</strong> &nbsp; <code>2 projects</code></summary>
 
 | Project | What it does | Tools |
 |---|---|---|
@@ -66,7 +66,7 @@ I build data pipelines, dashboards, and business apps. My projects range from pr
 </details>
 
 <details>
-<summary>🛠️ <strong>dbt — Analytics Engineering</strong> &nbsp; <code>2 projects</code></summary>
+<summary><img src="assets/portfolio/dbt-icon.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;<strong>dbt — Analytics Engineering</strong> &nbsp; <code>2 projects</code></summary>
 
 | Project | What it does | Tools |
 |---|---|---|
@@ -76,7 +76,7 @@ I build data pipelines, dashboards, and business apps. My projects range from pr
 </details>
 
 <details>
-<summary>📊 <strong>Power BI — Dashboards &amp; Analytics</strong> &nbsp; <code>2 projects</code></summary>
+<summary><img src="assets/portfolio/powerbi-icon.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;<strong>Power BI — Dashboards &amp; Analytics</strong> &nbsp; <code>2 projects</code></summary>
 
 | Project | What it does | Tools |
 |---|---|---|
@@ -86,7 +86,7 @@ I build data pipelines, dashboards, and business apps. My projects range from pr
 </details>
 
 <details>
-<summary>📱 <strong>Microsoft Power Platform</strong> &nbsp; <code>3 projects</code></summary>
+<summary><img src="assets/portfolio/powerplatform-icon.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;<strong>Microsoft Power Platform</strong> &nbsp; <code>3 projects</code></summary>
 
 | Project | What it does | Tools |
 |---|---|---|
