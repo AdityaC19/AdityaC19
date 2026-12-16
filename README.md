@@ -1,50 +1,27 @@
 # Aditya Chichghare
 
-I build data pipelines and business applications. This portfolio groups my projects by technology.
+**Data Engineer** &nbsp; · &nbsp; Lakehouses &nbsp; / &nbsp; Streaming &nbsp; / &nbsp; Analytics
 
-<details open>
-<summary><strong>Microsoft Power Platform</strong></summary>
+I build data pipelines, dashboards, and business apps. My projects range from processing healthcare claims in **Delta Lake** to streaming live crypto prices with **Microsoft Fabric**.
 
-| Project | What it does | Tools |
-|---|---|---|
-| [Tasky](https://github.com/AdityaC19/tasky-power-apps) | Organizes projects and their related tasks in a responsive app. | Power Apps, SharePoint |
-| [Employee Leave Approval](https://github.com/AdityaC19/employee-leave-approval-power-automate) | Routes leave requests to managers and notifies employees of the decision. | Power Automate |
-| [Student Registration](https://github.com/AdityaC19/student-registration-power-platform) | Lets staff review registrations, save them to SharePoint, and refresh a Power BI report from the app. | Power Apps, SharePoint, Power Automate, Power BI |
+![Azure](assets/portfolio/azure.svg) ![Databricks](assets/portfolio/databricks.svg) ![Snowflake](assets/portfolio/snowflake.svg) ![dbt](assets/portfolio/dbt.svg) ![Fabric](assets/portfolio/fabric.svg) ![Python](assets/portfolio/python.svg) ![SQL](assets/portfolio/sql.svg) ![Power BI](assets/portfolio/powerbi.svg)
 
-</details>
+## Featured projects
 
-<details open>
-<summary><strong>Snowflake — Data Engineering</strong></summary>
+<p align="center">
+<a href="https://github.com/AdityaC19/fabric-crypto-streaming"><img src="assets/portfolio/crypto.svg" width="260" alt="Real-time crypto prices — Follow Binance.US prices from API snapshots to a live dashboard. Open repository."></a> &nbsp; 
+<a href="https://github.com/AdityaC19/Tokyo-Olympics-Azure"><img src="assets/portfolio/tokyo.svg" width="260" alt="Tokyo Olympics — Compare participation by discipline and medal rankings by country. Open repository."></a> &nbsp; 
+<a href="https://github.com/AdityaC19/spotify-listening-power-bi"><img src="assets/portfolio/spotify.svg" width="260" alt="Spotify listening patterns — Explore repeat plays, favorite artists and listening habits by hour. Open repository."></a>
+</p>
 
-| Project | What it does | Tools |
-|---|---|---|
-| [ODI Cricket Analytics](https://github.com/AdityaC19/snowflake-cricket-analytics) | Transforms nested match files into ball-by-ball data for team and player analysis. | Snowflake, SnowSQL, SQL, Snowsight |
-| [Swiggy Food Delivery Analytics](https://github.com/AdityaC19/snowflake-swiggy-pipeline) | Models orders, menu items, and deliveries for restaurant and delivery reporting. | Snowflake, SQL, Streamlit |
+📓 [Crypto notebook](https://github.com/AdityaC19/fabric-crypto-streaming/blob/main/notebooks/Real-Time-Crypto-Stream.ipynb) &nbsp; · &nbsp; [Olympics notebook](https://github.com/AdityaC19/Tokyo-Olympics-Azure/blob/main/Tokyo%20Olympic%20Transformation.ipynb) &nbsp; · &nbsp; [Spotify heatmap](https://github.com/AdityaC19/spotify-listening-power-bi/blob/main/screenshots/listening-patterns.webp)
 
-</details>
+## Project directory
 
-<details open>
-<summary><strong>dbt — Analytics Engineering</strong></summary>
+**20 projects** across **7 technology areas**. Expand a section to see the repositories and tools.
 
-| Project | What it does | Tools |
-|---|---|---|
-| [Netflix-Style Movie Analytics](https://github.com/AdityaC19/netflix-dbt-snowflake) | Combines MovieLens ratings and movie metadata to compare scores and audience size by title. | dbt, Snowflake, ADLS, SQL |
-| [MediFlow](https://github.com/AdityaC19/mediflow-dbt-snowflake) | Models Medicare claims and admissions for cost, readmission, and provider utilization reports. | Airflow, Snowflake, dbt |
-
-</details>
-
-<details open>
-<summary><strong>Azure — Data Engineering</strong></summary>
-
-| Project | What it does | Tools |
-|---|---|---|
-| [Healthcare Claims Lakehouse](https://github.com/AdityaC19/azure-healthcare-lakehouse) | Converts claims and encounters to Parquet and merges updated claims into Silver Delta tables. | Azure Data Factory, ADLS Gen2, Databricks, Delta Lake |
-| [Tokyo Olympics Analytics](https://github.com/AdityaC19/Tokyo-Olympics-Azure) | Compares medal rankings and participation across 46 disciplines at the Tokyo Games. | Azure Databricks, PySpark, ADLS Gen2 |
-
-</details>
-
-<details open>
-<summary><strong>Databricks — Lakehouse Engineering</strong></summary>
+<details>
+<summary>🧱 <strong>Databricks — Lakehouse Engineering</strong> &nbsp; <code>8 projects</code></summary>
 
 | Project | What it does | Tools |
 |---|---|---|
@@ -59,8 +36,18 @@ I build data pipelines and business applications. This portfolio groups my proje
 
 </details>
 
-<details open>
-<summary><strong>Microsoft Fabric — Real-Time Intelligence</strong></summary>
+<details>
+<summary>☁️ <strong>Azure — Data Engineering</strong> &nbsp; <code>2 projects</code></summary>
+
+| Project | What it does | Tools |
+|---|---|---|
+| [Healthcare Claims Lakehouse](https://github.com/AdityaC19/azure-healthcare-lakehouse) | Converts claims and encounters to Parquet and merges updated claims into Silver Delta tables. | Azure Data Factory, ADLS Gen2, Databricks, Delta Lake |
+| [Tokyo Olympics Analytics](https://github.com/AdityaC19/Tokyo-Olympics-Azure) | Compares medal rankings and participation across 46 disciplines at the Tokyo Games. | Azure Databricks, PySpark, ADLS Gen2 |
+
+</details>
+
+<details>
+<summary>⚡ <strong>Microsoft Fabric — Real-Time Intelligence</strong> &nbsp; <code>1 project</code></summary>
 
 | Project | What it does | Tools |
 |---|---|---|
@@ -68,12 +55,43 @@ I build data pipelines and business applications. This portfolio groups my proje
 
 </details>
 
-<details open>
-<summary><strong>Power BI — Dashboards &amp; Analytics</strong></summary>
+<details>
+<summary>❄️ <strong>Snowflake — Data Engineering</strong> &nbsp; <code>2 projects</code></summary>
+
+| Project | What it does | Tools |
+|---|---|---|
+| [ODI Cricket Analytics](https://github.com/AdityaC19/snowflake-cricket-analytics) | Transforms nested match files into ball-by-ball data for team and player analysis. | Snowflake, SnowSQL, SQL, Snowsight |
+| [Swiggy Food Delivery Analytics](https://github.com/AdityaC19/snowflake-swiggy-pipeline) | Models orders, menu items, and deliveries for restaurant and delivery reporting. | Snowflake, SQL, Streamlit |
+
+</details>
+
+<details>
+<summary>🛠️ <strong>dbt — Analytics Engineering</strong> &nbsp; <code>2 projects</code></summary>
+
+| Project | What it does | Tools |
+|---|---|---|
+| [Netflix-Style Movie Analytics](https://github.com/AdityaC19/netflix-dbt-snowflake) | Combines MovieLens ratings and movie metadata to compare scores and audience size by title. | dbt, Snowflake, ADLS, SQL |
+| [MediFlow](https://github.com/AdityaC19/mediflow-dbt-snowflake) | Models Medicare claims and admissions for cost, readmission, and provider utilization reports. | Airflow, Snowflake, dbt |
+
+</details>
+
+<details>
+<summary>📊 <strong>Power BI — Dashboards &amp; Analytics</strong> &nbsp; <code>2 projects</code></summary>
 
 | Project | What it does | Tools |
 |---|---|---|
 | [Spotify Listening Analytics](https://github.com/AdityaC19/spotify-listening-power-bi) | Explores listening activity through annual trends, rankings, and an hourly heatmap. | Power BI |
 | [Global Airbnb Performance Dashboard](https://github.com/AdityaC19/airbnb-performance-power-bi) | Compares listing supply, Superhost activity, pricing, and guest reviews across cities. | Power BI |
+
+</details>
+
+<details>
+<summary>📱 <strong>Microsoft Power Platform</strong> &nbsp; <code>3 projects</code></summary>
+
+| Project | What it does | Tools |
+|---|---|---|
+| [Tasky](https://github.com/AdityaC19/tasky-power-apps) | Organizes projects and their related tasks in a responsive app. | Power Apps, SharePoint |
+| [Employee Leave Approval](https://github.com/AdityaC19/employee-leave-approval-power-automate) | Routes leave requests to managers and notifies employees of the decision. | Power Automate |
+| [Student Registration](https://github.com/AdityaC19/student-registration-power-platform) | Lets staff review registrations, save them to SharePoint, and refresh a Power BI report from the app. | Power Apps, SharePoint, Power Automate, Power BI |
 
 </details>
