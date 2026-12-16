@@ -29,5 +29,25 @@ I build data pipelines and business applications. This portfolio groups my proje
 | Project | What it does | Tools |
 |---|---|---|
 | [Netflix-Style Movie Analytics](https://github.com/AdityaC19/netflix-dbt-snowflake) | Combines MovieLens ratings and movie metadata to compare scores and audience size by title. | dbt, Snowflake, Amazon S3, SQL |
+| [MediFlow](https://github.com/AdityaC19/mediflow-dbt-snowflake) | Models Medicare claims and admissions for cost, readmission, and provider utilization reports. | Airflow, Snowflake, dbt |
+
+</details>
+
+<details open>
+<summary><strong>Azure — Data Engineering</strong></summary>
+
+| Project | What it does | Tools |
+|---|---|---|
+| [Healthcare Claims Lakehouse](https://github.com/AdityaC19/azure-healthcare-lakehouse) | Converts claims and encounters to Parquet and merges updated claims into Silver Delta tables. | Azure Data Factory, ADLS Gen2, Databricks, Delta Lake |
+| [Tokyo Olympics Analytics](https://github.com/AdityaC19/Tokyo-Olympics-Azure) | Compares medal rankings and participation across 46 disciplines at the Tokyo Games. | Azure Databricks, PySpark, ADLS Gen2 |
+
+</details>
+
+<details open>
+<summary><strong>Databricks — Lakehouse Engineering</strong></summary>
+
+| Project | What it does | Tools |
+|---|---|---|
+| [Netflix Catalog Lakehouse](https://github.com/AdityaC19/netflix-databricks-lakehouse) | Tracks catalog growth, genres, and production countries through incremental file ingestion. | Azure Data Factory, Auto Loader, PySpark, Delta Lake |
 
 </details>
