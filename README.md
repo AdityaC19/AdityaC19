@@ -49,6 +49,13 @@ I build data pipelines and business applications. This portfolio groups my proje
 | Project | What it does | Tools |
 |---|---|---|
 | [Netflix Catalog Lakehouse](https://github.com/AdityaC19/netflix-databricks-lakehouse) | Tracks catalog growth, genres, and production countries through incremental file ingestion. | Azure Data Factory, Auto Loader, PySpark, Delta Lake |
+| [Retail Sales Ingestion](https://github.com/AdityaC19/azure-databricks-retail-ingestion) | Loads new sales files into Delta Lake and tracks sales by item and store. | ADLS Gen2, Auto Loader, PySpark, Delta Lake |
+| [Governed Data Access](https://github.com/AdityaC19/azure-databricks-unity-catalog) | Controls access to sales files and tables through Azure managed identities and catalog grants. | Unity Catalog, ADLS Gen2, Azure RBAC |
+| [Delta Lake Under the Hood](https://github.com/AdityaC19/databricks-delta-lake) | Traces a merge through the transaction log to show full table snapshots and individual row changes. | Delta Lake, PySpark, Change Data Feed |
+| [Streaming Sales](https://github.com/AdityaC19/databricks-sales-declarative-pipelines) | Combines regional sales streams while preserving customer and product history. | Lakeflow Declarative Pipelines, PySpark, AUTO CDC |
+| [Order Processing](https://github.com/AdityaC19/databricks-lakeflow-order-jobs) | Coordinates order, product, and region loads and skips the refresh when no orders arrive. | Lakeflow Jobs, PySpark, Parquet |
+| [Flight Booking Analytics](https://github.com/AdityaC19/databricks-flight-bookings-genie) | Compares booking value by airport and passenger nationality through SQL reports and natural-language queries. | Databricks SQL, Genie |
+| [Databricks CI/CD](https://github.com/AdityaC19/databricks-asset-bundles-cicd) | Deploys versioned jobs and pipelines to development and production workspaces. | Databricks Asset Bundles, Git, YAML, Databricks CLI |
 
 </details>
 
