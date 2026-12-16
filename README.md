@@ -12,3 +12,22 @@ I build data pipelines and business applications. This portfolio groups my proje
 | [Student Registration](https://github.com/AdityaC19/student-registration-power-platform) | Lets staff review registrations, save them to SharePoint, and refresh a Power BI report from the app. | Power Apps, SharePoint, Power Automate, Power BI |
 
 </details>
+
+<details open>
+<summary><strong>Snowflake — Data Engineering</strong></summary>
+
+| Project | What it does | Tools |
+|---|---|---|
+| [ODI Cricket Analytics](https://github.com/AdityaC19/snowflake-cricket-analytics) | Transforms nested match files into ball-by-ball data for team and player analysis. | Snowflake, SnowSQL, SQL, Snowsight |
+| [Swiggy Food Delivery Analytics](https://github.com/AdityaC19/snowflake-swiggy-pipeline) | Models orders, menu items, and deliveries for restaurant and delivery reporting. | Snowflake, SQL, Streamlit |
+
+</details>
+
+<details open>
+<summary><strong>dbt — Analytics Engineering</strong></summary>
+
+| Project | What it does | Tools |
+|---|---|---|
+| [Netflix-Style Movie Analytics](https://github.com/AdityaC19/netflix-dbt-snowflake) | Combines MovieLens ratings and movie metadata to compare scores and audience size by title. | dbt, Snowflake, Amazon S3, SQL |
+
+</details>
