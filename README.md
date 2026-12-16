@@ -51,3 +51,13 @@ I build data pipelines and business applications. This portfolio groups my proje
 | [Netflix Catalog Lakehouse](https://github.com/AdityaC19/netflix-databricks-lakehouse) | Tracks catalog growth, genres, and production countries through incremental file ingestion. | Azure Data Factory, Auto Loader, PySpark, Delta Lake |
 
 </details>
+
+<details open>
+<summary><strong>Power BI — Dashboards &amp; Analytics</strong></summary>
+
+| Project | What it does | Tools |
+|---|---|---|
+| [Spotify Listening Analytics](https://github.com/AdityaC19/spotify-listening-power-bi) | Explores listening activity through annual trends, rankings, and an hourly heatmap. | Power BI |
+| [Global Airbnb Performance Dashboard](https://github.com/AdityaC19/airbnb-performance-power-bi) | Compares listing supply, Superhost activity, pricing, and guest reviews across cities. | Power BI |
+
+</details>
