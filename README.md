@@ -60,6 +60,15 @@ I build data pipelines and business applications. This portfolio groups my proje
 </details>
 
 <details open>
+<summary><strong>Microsoft Fabric — Real-Time Intelligence</strong></summary>
+
+| Project | What it does | Tools |
+|---|---|---|
+| [Real-Time Crypto Price Tracking](https://github.com/AdityaC19/fabric-crypto-streaming) | Streams Binance.US price snapshots into Eventhouse and charts price changes by trading pair on a live dashboard. | Python, Fabric Eventstream, Eventhouse, KQL, Real-Time Dashboard |
+
+</details>
+
+<details open>
 <summary><strong>Power BI — Dashboards &amp; Analytics</strong></summary>
 
 | Project | What it does | Tools |
