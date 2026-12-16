@@ -28,7 +28,7 @@ I build data pipelines and business applications. This portfolio groups my proje
 
 | Project | What it does | Tools |
 |---|---|---|
-| [Netflix-Style Movie Analytics](https://github.com/AdityaC19/netflix-dbt-snowflake) | Combines MovieLens ratings and movie metadata to compare scores and audience size by title. | dbt, Snowflake, Amazon S3, SQL |
+| [Netflix-Style Movie Analytics](https://github.com/AdityaC19/netflix-dbt-snowflake) | Combines MovieLens ratings and movie metadata to compare scores and audience size by title. | dbt, Snowflake, ADLS, SQL |
 | [MediFlow](https://github.com/AdityaC19/mediflow-dbt-snowflake) | Models Medicare claims and admissions for cost, readmission, and provider utilization reports. | Airflow, Snowflake, dbt |
 
 </details>
